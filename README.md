@@ -11,7 +11,7 @@ Desenvolvido durante meus estudos de Python de análise de dados.
 
 - [x] Carregamento e exploração das tabelas
 - [x] Limpeza e filtros
-- [ ] Criação das métricas de prazo e atraso
+- [x] Criação das métricas de prazo e atraso
 - [ ] Junção das tabelas
 - [ ] Análises e gráficos
 - [ ] Dashboard em Streamlit
