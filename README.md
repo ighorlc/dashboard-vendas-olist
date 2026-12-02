@@ -7,6 +7,8 @@ Desenvolvido durante meus estudos de Python de análise de dados.
 
 **Ferramentas:** Python, pandas, Plotly, Streamlit
 
+![Nota média por faixa de atraso](grafico_atraso_nota.png)
+
 ## Etapas do projeto
 
 - [x] Carregamento e exploração das tabelas
